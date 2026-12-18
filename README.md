@@ -1,6 +1,6 @@
 # Employee Performance & Retention Analysis
 
-![Business Analytics with AI Training - Certificate of Completion](certificate1.jpg)
+![Business Analytics with AI Training - Certificate of Completion](certificate_1.jpg)
 
 Final capstone project for the **6-week Business Analytics with AI** training from **Internshala Trainings** (completed December 18, 2026, scoring **88%**).
 
