@@ -3,7 +3,7 @@
 Final project for the **Business Analytics with AI** (6-week) training from **Internshala Trainings** (Score: **88%**, December 18, 2026).
 
 ![Business Analytics with AI Training - Certificate of Completion](certificate_1.jpg)
-![CAN_42187836_5880088](CAN_42187836_5880088.pdf)
+![CAN_42187836_5880088](CAN_42187836_5880088_page-0001.jpg)
 
 ## About This Project
 I analyzed an HR dataset of **17,414 employees** using Python to understand employee performance, training scores, and retention trends across departments.
